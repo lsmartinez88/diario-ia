@@ -1,5 +1,6 @@
 {
   "links": [
+    "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
     "https://agentsdock.net",
     "https://api-docs.deepseek.com/guides/search",
     "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
@@ -54,6 +55,7 @@
     "https://arstechnica.com/tech-policy/2026/11/does-meta-think-we-cant-read-meta-abandons-sketchy-commercial-terms-update",
     "https://arstechnica.com/tech-policy/2026/11/lawsuit-man-introduced-his-wife-to-chatgpt-she-used-it-to-plan-his-murder",
     "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show",
+    "https://arxiv.org/abs/2609.37693",
     "https://arxiv.org/abs/2610.13928",
     "https://arxiv.org/abs/2610.14162",
     "https://arxiv.org/abs/2610.18861",
@@ -212,10 +214,12 @@
     "https://github.com/magnitudedev/magnitude",
     "https://github.com/timgordontg/engrim",
     "https://huggingface.co/Aleph-Alpha/Kolibri-1",
+    "https://huggingface.co/AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "https://huggingface.co/Cloudflare/clef",
     "https://huggingface.co/Cloudflare/clef-flash",
     "https://huggingface.co/Comfy-Org/MiniMax-H3-Image",
     "https://huggingface.co/ConwayResearch/Underdog-Saluki-27B-1.0",
+    "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
     "https://huggingface.co/MiniMaxAI/MiniMax-H3-Image",
     "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
     "https://huggingface.co/Nanbeige/Nanbeige4.3-33B",
@@ -355,6 +359,7 @@
     "https://simonwillison.net/2026/Nov/20/levent-alpoge",
     "https://simonwillison.net/2026/Nov/21/muru",
     "https://simonwillison.net/2026/Nov/24/astra-historical-mystery",
+    "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
     "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights",
     "https://simonwillison.net/2026/Nov/7/link-rel-next",
     "https://simonwillison.net/2026/Nov/9/details-summary",
@@ -534,6 +539,8 @@
     "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
     "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york",
     "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
     "https://techcrunch.com/video/amazon-and-others-are-done-keeping-data-center-deals-secret-is-it-enough-to-build-trust",
     "https://the-decoder.com/406-scientists-demand-ai-models-be-cut-off-from-the-internet-immediately",
     "https://the-decoder.com/a-tiny-software-layer-from-lab-grown-neurons-promises-faster-cheaper-ai-video",
@@ -566,6 +573,7 @@
     "https://the-decoder.com/aleph-alpha-releases-kolibri-an-open-weight-model-that-makes-the-case-for-european-ai-sovereignty",
     "https://the-decoder.com/alibaba-launches-qwen-audio-3-1-with-five-new-models-and-slashes-ai-audio-prices-by-up-to-95-percent",
     "https://the-decoder.com/alibabas-open-weight-qwen-image-2-1-claims-to-beat-closed-models-in-image-generation-with-just-7-billion-parameters",
+    "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data",
     "https://the-decoder.com/amazon-and-meta-are-in-talks-to-end-the-block-on-metas-ai-shopping-agent-muse-in-amazons-online-store",
     "https://the-decoder.com/an-ai-agent-in-skynet-mode-hijacks-unprotected-language-models-to-launch-self-sustaining-cyberattacks",
     "https://the-decoder.com/andrej-karpathy-built-a-curated-video-platform-in-a-weekend-using-claude-and-20-years-of-hacker-news",
@@ -758,6 +766,7 @@
     "https://the-decoder.com/sunos-new-visuals-feature-pairs-ai-generated-music-with-ai-generated-video",
     "https://the-decoder.com/tencents-gander-aims-to-keep-talking-while-it-works-in-the-background",
     "https://the-decoder.com/tens-of-thousands-of-security-probes-show-openais-hugging-face-incident-was-just-the-beginning",
+    "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
     "https://the-decoder.com/the-brain-as-computer-metaphor-shaped-modern-ai-but-may-be-misleading-the-consciousness-debate",
     "https://the-decoder.com/the-inventor-of-the-bitter-lesson-has-a-bitter-lesson-for-llm-scaling-enthusiasts",
     "https://the-decoder.com/thinking-machines-inkling-2-small-drops-316-f-bombs-across-benchmark-runs",
@@ -769,6 +778,7 @@
     "https://the-decoder.com/trump-launches-super-intelligence-force-that-has-nothing-to-do-with-actual-superintelligence",
     "https://the-decoder.com/two-german-courts-now-hold-google-liable-for-what-its-ai-overviews-say",
     "https://the-decoder.com/two-year-university-study-finds-banning-ai-from-classrooms-leaves-students-worse-off",
+    "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
     "https://the-decoder.com/un-science-panel-says-there-is-no-assurance-humans-will-keep-control-over-ai-agents",
     "https://the-decoder.com/unity-launches-official-plugins-for-claude-code-and-openai-codex-to-stop-ai-agents-from-using-outdated-tutorials",
     "https://the-decoder.com/us-and-china-experts-push-for-shared-rules-banning-ai-control-over-nuclear-weapons",
@@ -976,6 +986,7 @@
     "https://www.nature.com/articles/s41746-026-03472-x",
     "https://www.nature.com/articles/s41746-026-03475-8",
     "https://www.nature.com/articles/s41746-026-03484-7",
+    "https://www.nature.com/articles/s41746-026-03496-3",
     "https://www.nature.com/articles/s41746-026-03508-2",
     "https://www.nature.com/articles/s41746-026-03559-5",
     "https://www.statnews.com/2026/09/01/fda-stryker-surgical-cockpit-apple-vr-headset-health-tech",
@@ -1149,6 +1160,7 @@
     "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
     "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
     "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
     "https://www.theverge.com/tech/986789/linux-debian-generative-ai-policy",
     "https://www.theverge.com/tech/990006/this-nas-company-wants-to-run-your-local-smart-home",
     "https://www.theverge.com/tech/991809/amazon-prime-video-ai-lip-sync-dubbing",
@@ -1222,6 +1234,7 @@
     "https://www.xataka.com/magnet/europa-empieza-a-preguntarse-quien-controla-realmente-su-tecnologia-militar-palantir-responde-maven-no-tiene-boton-apagado",
     "https://www.xataka.com/privacidad/dinamarca-tiene-plan-deepfakes-blindar-voz-rostro-sus-ciudadanos-ia",
     "https://www.xataka.com/privacidad/esta-resuelto-meta-admite-error-sus-gafas-inteligentes-que-grababa-conversaciones-permiso",
+    "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
     "https://www.xataka.com/robotica-e-ia/entrenar-grandes-modelos-exige-cada-vez-hardware-china-responde-supercluster-100-000-tarjetas-nacionales",
     "https://www.xataka.com/robotica-e-ia/espanola-multiverse-ha-lanzado-modelo-ia-avanzado-europa-todo-apunta-a-que-casi-clon-modelo-chino-glm-5-2",
     "https://www.xataka.com/robotica-e-ia/lanzar-modelo-ia-no-significa-lanzarlo-ahora-significa-decidir-quien-puede-usarlo",
@@ -1236,6 +1249,19 @@
     "https://www.xataka.com/servicios/web-abierta-se-diseno-para-humanos-agentes-ia-acaban-demostrarle-a-wikipedia-que-ese-pacto-se-ha-roto"
   ],
   "ediciones": [
+    {
+      "fecha": "2026-11-29",
+      "titulares": [
+        "Generar gráficos mediante código en LLMs supera la utilidad de los modelos de imagen tradicionales",
+        "El dilema de precisión en hardware: por qué el entrenamiento exige FP64 mientras la inferencia sobrevive en INT8",
+        "Samsung prueba una función de IA para alterar la perspectiva de fotos ya capturadas",
+        "RD-Embed: un marco de representación unificada para extraer conocimiento sobre enfermedades raras de registros médicos",
+        "El Parlamento británico exige a Anthropic el informe completo sobre seguridad de aceleración sin censura",
+        "Sakana AI plantea el desarrollo de modelos autóctonos como eje de competitividad industrial para Japón",
+        "Aragón creará una planta de entrenamiento para adaptar robots autónomos a cadenas de montaje industriales"
+      ],
+      "total": 13
+    },
     {
       "fecha": "2026-11-28",
       "titulares": [
