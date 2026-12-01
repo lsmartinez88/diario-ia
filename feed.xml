@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 30 Nov 2026 10:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:45:54 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 1 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-01.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-01.html</guid>
+      <pubDate>Tue, 01 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Anthropic pausa el entrenamiento de su próximo modelo y reasigna personal a seguridad · Modelos no lanzados de Anthropic hallan vulnerabilidades teóricas en criptografía basada en redes · SpaceXSI absorbe Cursor y relanza su ecosistema bajo la marca Grok Build</description>
+    </item>
     <item>
       <title>Diario IA — 30 de noviembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-30.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-11.html</guid>
       <pubDate>Wed, 11 Nov 2026 11:00:00 +0000</pubDate>
       <description>Google abre al público general Gemini 4 Carbon con arquitectura para enjambres · Nvidia presenta GR00T 2 para trasladar movimientos humanos de video a robots · DeepMind logra verificar formalmente el cifrado de Signal usando agentes y Lean</description>
-    </item>
-    <item>
-      <title>Diario IA — 10 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-10.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-10.html</guid>
-      <pubDate>Tue, 10 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Anthropic publica las versiones 5.2 de Fable y Mythos de cara a su inminente salida a bolsa · Detectan la exposición masiva de credenciales y claves de API de desarrolladores a través de configuraciones de Claude Code · Estudio advierte que los mensajes de salud precisos generados por IA pueden alterar la conducta y resultar contraproducentes</description>
     </item>
   </channel>
 </rss>
