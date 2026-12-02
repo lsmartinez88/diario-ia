@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:45:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:42:57 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 2 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-02.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-02.html</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Google DeepMind presenta CellGemma para predecir respuestas celulares y acelerar investigación oncológica · IQVIA lanza Life Science Models para simular y predecir resultados de ensayos clínicos · Argenx reporta resultados positivos en fase 3 para su terapia en enfermedades musculares</description>
+    </item>
     <item>
       <title>Diario IA — 1 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-01.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-12.html</guid>
       <pubDate>Thu, 12 Nov 2026 11:00:00 +0000</pubDate>
       <description>Google entra en el mercado de modelos de decisión con Gemini Decision 1 · AlphaGenome 2 mapea variaciones de ADN para conectar mutaciones con enfermedades · Amazon y Spring llevan la orquestación agéntica nativa al ecosistema Java</description>
-    </item>
-    <item>
-      <title>Diario IA — 11 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-11.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-11.html</guid>
-      <pubDate>Wed, 11 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Google abre al público general Gemini 4 Carbon con arquitectura para enjambres · Nvidia presenta GR00T 2 para trasladar movimientos humanos de video a robots · DeepMind logra verificar formalmente el cifrado de Signal usando agentes y Lean</description>
     </item>
   </channel>
 </rss>

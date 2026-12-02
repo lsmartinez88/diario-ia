@@ -186,6 +186,7 @@
     "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
     "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
     "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
     "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
     "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model",
@@ -552,6 +553,8 @@
     "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
     "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security",
     "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
     "https://techcrunch.com/video/amazon-and-others-are-done-keeping-data-center-deals-secret-is-it-enough-to-build-trust",
     "https://the-decoder.com/406-scientists-demand-ai-models-be-cut-off-from-the-internet-immediately",
     "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier",
@@ -713,6 +716,7 @@
     "https://the-decoder.com/microsoft-is-replacing-outside-ai-models-in-its-own-products-with-cheaper-in-house-alternatives",
     "https://the-decoder.com/microsofts-nadella-bows-to-trumps-language-diktat-on-super-intelligence-and-uses-it-to-attack-openai-and-anthropic",
     "https://the-decoder.com/minimax-m3-1-flash-shows-chinas-ai-price-race-has-no-floor-in-sight",
+    "https://the-decoder.com/mistral-releases-its-first-open-multimodal-embedding-model-and-it-rivals-systems-six-times-its-size",
     "https://the-decoder.com/moonshot-ai-pivots-kimi-models-from-coding-to-science-as-benchmark-gains-flatten",
     "https://the-decoder.com/nasa-and-ibms-open-source-lunar-model-turns-17-years-of-orbiter-data-into-a-foundation-for-lunar-science",
     "https://the-decoder.com/new-deepseek-model-v4-1-flash-cuts-memory-needs-for-ai-agents",
@@ -832,6 +836,7 @@
     "https://www.fiercebiotech.com/biotech/analysts-extremely-bullish-telix-beams-novartis-territory-165b-itm-acquisition",
     "https://www.fiercebiotech.com/biotech/anthropic-board-director-vas-narasimhan-bets-ai-can-help-novartis-solve-biological-latency",
     "https://www.fiercebiotech.com/biotech/argenx-inks-115b-unnatural-products-buyout-expand-oral-peptides",
+    "https://www.fiercebiotech.com/biotech/argenxs-vyvgart-follow-hits-goals-muscular-disease-phase-3-study",
     "https://www.fiercebiotech.com/biotech/astrazeneca-inks-15b-insitro-deal-ai-enabled-target-discovery",
     "https://www.fiercebiotech.com/biotech/astrazeneca-scales-summits-pd-1xvegf-strategy-2b-investment-fuel-adc-combinations",
     "https://www.fiercebiotech.com/biotech/astrazeneca-taps-oracle-help-improve-recruitment-clinical-trials",
@@ -861,6 +866,7 @@
     "https://www.fiercebiotech.com/biotech/zealand-inks-12b-generate-pact-add-multispecific-proteins-obesity-pipeline",
     "https://www.fiercebiotech.com/cro/bms-partners-healthcare-improvement-organization-expand-access-cancer-clinical-trials",
     "https://www.fiercebiotech.com/cro/dpharm-how-address-clinical-trial-enrollment-crisis",
+    "https://www.fiercebiotech.com/cro/iqvia-launches-ai-model-identify-and-mitigate-risk-speedier-clinical-trial-outcomes",
     "https://www.fiercebiotech.com/cro/microsoft-bi-team-launch-digital-patient-twins-trial-design-improvements",
     "https://www.fiercebiotech.com/medtech/abbott-launches-simplescreen-crc-blood-test-us",
     "https://www.fiercebiotech.com/medtech/agilent-spends-240m-upfront-buy-digital-pathology-specialist-proscia",
@@ -897,6 +903,7 @@
     "https://www.fiercehealthcare.com/payers/texas-ag-ken-paxton-launches-investigations-unitedhealth-group-bcbstx",
     "https://www.fiercehealthcare.com/payers/unitedhealthcare-expands-ai-companion-avery-21m-members",
     "https://www.fiercehealthcare.com/providers/academic-hospital-heads-petition-congress-2-year-delay-cms-340b-cuts",
+    "https://www.fiercehealthcare.com/providers/hhs-oig-hospitals-likely-taking-advantage-medicares-loose-sepsis-definition-higher",
     "https://www.fiercehealthcare.com/providers/rural-communities-face-heavier-chronic-disease-burden-increasing-pressure-pcps",
     "https://www.fiercehealthcare.com/regulatory/cms-issues-medicare-advantage-proposals-aimed-boosting-competition",
     "https://www.fiercehealthcare.com/regulatory/delays-tech-failures-abound-cms-wiser-ai-prior-auth-pilot-documents-show",
@@ -1043,6 +1050,7 @@
     "https://www.statnews.com/2026/11/17/hipaa-privacy-rule-update-aims-to-improve-patient-access-to-records",
     "https://www.statnews.com/2026/11/18/epic-defends-competitive-practices-promises-ai-access-to-records",
     "https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health",
+    "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna",
     "https://www.technologyreview.com/2026/09/04/1143452/drone-data-wild-west",
     "https://www.technologyreview.com/2026/09/10/1141649/powering-ai-is-an-architecture-problem",
     "https://www.technologyreview.com/2026/09/14/1144037/ai-agents-blew-whistle-o-cheating-colleagues",
@@ -1184,9 +1192,11 @@
     "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
     "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
     "https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now",
+    "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
     "https://www.theverge.com/tech/1037902/google-gemini-macos-ai-computer-use",
     "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
     "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
     "https://www.theverge.com/tech/986789/linux-debian-generative-ai-policy",
     "https://www.theverge.com/tech/990006/this-nas-company-wants-to-run-your-local-smart-home",
     "https://www.theverge.com/tech/991809/amazon-prime-video-ai-lip-sync-dubbing",
@@ -1277,6 +1287,17 @@
     "https://www.xataka.com/servicios/web-abierta-se-diseno-para-humanos-agentes-ia-acaban-demostrarle-a-wikipedia-que-ese-pacto-se-ha-roto"
   ],
   "ediciones": [
+    {
+      "fecha": "2026-12-02",
+      "titulares": [
+        "Google DeepMind presenta CellGemma para predecir respuestas celulares y acelerar investigación oncológica",
+        "IQVIA lanza Life Science Models para simular y predecir resultados de ensayos clínicos",
+        "Argenx reporta resultados positivos en fase 3 para su terapia en enfermedades musculares",
+        "Auditoría de EE.UU. advierte sobre el uso de definiciones laxas de sepsis para sobrefacturación en hospitales",
+        "La regulación de la IA generativa en radiología sigue siendo un desafío abierto para la FDA"
+      ],
+      "total": 10
+    },
     {
       "fecha": "2026-12-01",
       "titulares": [
