@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 12:43:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:39:42 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 9 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-09.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-09.html</guid>
+      <pubDate>Wed, 09 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Google lanza Nano Banana 3 con soporte nativo de capas y exportación en vectores · Allen AI publica SPECTER3 para indexación semántica de literatura científica y patentes · Amazon Bedrock incorpora aislamiento estricto por capas para agentes con Strands Box</description>
+    </item>
     <item>
       <title>Diario IA — 8 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-08.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-19.html</guid>
       <pubDate>Thu, 19 Nov 2026 11:00:00 +0000</pubDate>
       <description>Google DeepMind presenta Gemini 4 Neon enfocado en programación y razonamiento · Apple publica FastFrames para generación de video con latencia interactiva · Microsoft reemplaza modelos comerciales por alternativas internas para abaratar costos</description>
-    </item>
-    <item>
-      <title>Diario IA — 18 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-18.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-18.html</guid>
-      <pubDate>Wed, 18 Nov 2026 11:00:00 +0000</pubDate>
-      <description>OpenAI publica GPT-6.2 Astra y Sol con rebajas de precio de hasta el 80% en su API · Microsoft integra la suite de Office dentro de Copilot para operar como plataforma de agentes · NVIDIA presenta herramientas agénticas para planificación y ejecución de experimentos científicos</description>
     </item>
   </channel>
 </rss>
