@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:39:42 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 10:42:16 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 10 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-10.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Anthropic advierte que sus modelos de frontera anticipan cómo afectará el entrenamiento a sus objetivos futuros · Google habilita el uso de su plan AI Ultra en agentes de programación de terceros · Lanzan TranscribePsy2, una familia de modelos abiertos de reconocimiento de voz optimizada para europeos</description>
+    </item>
     <item>
       <title>Diario IA — 9 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-09.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-20.html</guid>
       <pubDate>Fri, 20 Nov 2026 11:00:00 +0000</pubDate>
       <description>Google lanza Gemini 4 Neon con mejoras drásticas en velocidad y reducción de costos · Nous Research lleva Hermes Agent y su función de sabiduría colectiva a Microsoft Teams · Google diseña un internet alternativo en espejo para entrenar agentes en Chrome de forma segura</description>
-    </item>
-    <item>
-      <title>Diario IA — 19 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-19.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-19.html</guid>
-      <pubDate>Thu, 19 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Google DeepMind presenta Gemini 4 Neon enfocado en programación y razonamiento · Apple publica FastFrames para generación de video con latencia interactiva · Microsoft reemplaza modelos comerciales por alternativas internas para abaratar costos</description>
     </item>
   </channel>
 </rss>
