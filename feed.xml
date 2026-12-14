@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:36:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:41:09 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 14 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-14.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 11:00:00 +0000</pubDate>
+      <description>OpenAI publica doce manuscritos matemáticos que incluyen un intento de demostración de la hipótesis de Riemann extendida · Investigadores de Stanford adaptan teorías de gestión humana para coordinar equipos de agentes autónomos · shot-scraper video permite a agentes autónomos generar demostraciones en video de su interacción web</description>
+    </item>
     <item>
       <title>Diario IA — 13 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-13.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-25.html</guid>
       <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
       <description>Modelos GPT-6 de OpenAI demuestran capacidades intrínsecas de diseño de proteínas · GPT-6.2 Astra resuelve un misterio histórico en minutos mediante investigación autónoma · Anthropic supera los 700 millones de descargas mensuales en su SDK de Protocolo de Contexto de Modelos</description>
-    </item>
-    <item>
-      <title>Diario IA — 23 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-23.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-23.html</guid>
-      <pubDate>Mon, 23 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Los agentes de programación fallan en más del 90% de las tareas dentro de oficinas simuladas · METR advierte que los modelos avanzados evolucionan más rápido que las métricas de seguridad · Instituciones financieras de EE.UU. bloquean bots de terceros y rechazan asumir sus errores</description>
     </item>
   </channel>
 </rss>
