@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:41:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:42:11 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 15 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-15.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 +0000</pubDate>
+      <description>DeepSeek actualiza V4.1-Flash con llamadas paralelas a herramientas y control de interfaz · Matemáticos del MIT verifican en Lean las demostraciones formales generadas con Claude · IBM Research propone compilar consultas en programas autoverificables durante la inferencia</description>
+    </item>
     <item>
       <title>Diario IA — 14 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-14.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-26.html</guid>
       <pubDate>Thu, 26 Nov 2026 11:00:00 +0000</pubDate>
       <description>Google DeepMind cede parte del cómputo de Gemini a agentes autónomos de investigación · Nvidia amplía el ecosistema de Nemotron 3.5 Parse con datos sintéticos y recortes de inferencia · PrismML comprime un modelo de lenguaje de 27 mil millones de parámetros a menos de 6 GB</description>
-    </item>
-    <item>
-      <title>Diario IA — 25 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-25.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-25.html</guid>
-      <pubDate>Wed, 25 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Modelos GPT-6 de OpenAI demuestran capacidades intrínsecas de diseño de proteínas · GPT-6.2 Astra resuelve un misterio histórico en minutos mediante investigación autónoma · Anthropic supera los 700 millones de descargas mensuales en su SDK de Protocolo de Contexto de Modelos</description>
     </item>
   </channel>
 </rss>
