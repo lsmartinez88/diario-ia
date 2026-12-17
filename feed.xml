@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:38:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:36:13 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 17 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-17.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-17.html</guid>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Google presenta Gemini Titanium, su primer modelo de frontera enfocado en ciberdefensa · DeepMind lanza Gemini Live 1 y Live Duplex 1 con foco en video y voz interactiva · Meta renueva su suite generativa con Muse Video 2 y Muse Image 2</description>
+    </item>
     <item>
       <title>Diario IA — 16 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-16.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-28.html</guid>
       <pubDate>Sat, 28 Nov 2026 11:00:00 +0000</pubDate>
       <description>OpenAI demanda a Apple por presunto robo de secretos comerciales y coerción a proveedores compartidos</description>
-    </item>
-    <item>
-      <title>Diario IA — 27 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-27.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-27.html</guid>
-      <pubDate>Fri, 27 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Q.ANT diseña procesadores fotónicos para reducir drásticamente el consumo energético · Desarrolladores chinos buscan datos en Google y Meta tras el cerco de OpenAI y Anthropic · Inkling-2-Mini gana tracción local gracias a optimizaciones en cuantización de Unsloth</description>
     </item>
   </channel>
 </rss>
