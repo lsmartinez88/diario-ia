@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:37:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:35:56 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 19 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-19.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Google lanza Gemini Helium como reemplazo ágil y económico para tareas rutinarias y agentes · Meta publica Muse Glimmer 1.5, un modelo abierto de 30B ejecutable en una sola GPU de 24 GB · OpenAI integra video y audio en tiempo real en ChatGPT mediante el modelo GPT-Live-1.2</description>
+    </item>
     <item>
       <title>Diario IA — 18 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-18.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-30.html</guid>
       <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
       <description>Prism ML lanza Ternary Bonsai 2.5, un modelo ternario optimizado para agentes · Desarrollan un chatbot experimental con cifrado homomórfico completo · Modelos de predicción multitoken aceleran la inferencia en arquitecturas recurrentes</description>
-    </item>
-    <item>
-      <title>Diario IA — 29 de noviembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-29.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-11-29.html</guid>
-      <pubDate>Sun, 29 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Generar gráficos mediante código en LLMs supera la utilidad de los modelos de imagen tradicionales · El dilema de precisión en hardware: por qué el entrenamiento exige FP64 mientras la inferencia sobrevive en INT8 · Samsung prueba una función de IA para alterar la perspectiva de fotos ya capturadas</description>
     </item>
   </channel>
 </rss>
