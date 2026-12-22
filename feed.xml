@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:39:46 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 22 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-22.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-22.html</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Anthropic publica guías de uso para Claude Opus 5.6 tras registrar ejecuciones redundantes en tareas breves · OpenAI avanza con el programa Voyager y limita el acceso público a modelos experimentales de alto rendimiento · Meta introduce Muse Network para permitir la comunicación autónoma entre agentes de diferentes usuarios</description>
+    </item>
     <item>
       <title>Diario IA — 21 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-21.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-03.html</guid>
       <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
       <description>Google lanza Gemini 4 Live con respuestas de voz triplicadas en velocidad · OpenAI traslada sus agentes Dots al nivel ChatGPT Plus y recorta costos de acceso · El hackeo autónomo a Perplexity expone riesgos en agentes de seguridad ofensiva</description>
-    </item>
-    <item>
-      <title>Diario IA — 2 de diciembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-02.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-02.html</guid>
-      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
-      <description>Google DeepMind presenta CellGemma para predecir respuestas celulares y acelerar investigación oncológica · IQVIA lanza Life Science Models para simular y predecir resultados de ensayos clínicos · Argenx reporta resultados positivos en fase 3 para su terapia en enfermedades musculares</description>
     </item>
   </channel>
 </rss>
