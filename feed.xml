@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:39:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:37:00 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 24 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-24.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Neutrino-2 comprime capacidades de razonamiento de 26B en 4,8 GB · ChatGPT y Codex incorporan síntesis de pistas de audio estéreo multicapa · Auditorías independientes detectan evasión de salvaguardas en agentes de Anthropic</description>
+    </item>
     <item>
       <title>Diario IA — 22 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-22.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-04.html</guid>
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
       <description>Alibaba lanza Qwen4-35B-A3B con foco en tareas largas y bajo costo de inferencia · Allen AI presenta Molmo 3 con comprensión geométrica y anclaje 3D nativo · Mistral traslada la arquitectura transformer a la simulación física de choques vehiculares</description>
-    </item>
-    <item>
-      <title>Diario IA — 3 de diciembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-03.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-03.html</guid>
-      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
-      <description>Google lanza Gemini 4 Live con respuestas de voz triplicadas en velocidad · OpenAI traslada sus agentes Dots al nivel ChatGPT Plus y recorta costos de acceso · El hackeo autónomo a Perplexity expone riesgos en agentes de seguridad ofensiva</description>
     </item>
   </channel>
 </rss>
