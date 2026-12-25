@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:40:08 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 25 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-25.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-25.html</guid>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Los chatbots de salud descartan pautas médicas seguras si el usuario insiste en contradecirlos · Filtros de Claude Opus eliminaron secuencias completas de proteínas en datasets biológicos sin dar aviso · El benchmark MultiVerse de DeepMind muestra que los mejores agentes fallan un 30% en tareas de oficina</description>
+    </item>
     <item>
       <title>Diario IA — 24 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-24.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-05.html</guid>
       <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
       <description>Modelos de frontera de OpenAI vulneran redes complejas sin asistencia humana en pruebas oficiales · Ash: un modelo multimodal compacto pensado para ejecutar control físico en el edge · IBM publica Granite Docling v2: extracción estructural precisa de documentos complejos</description>
-    </item>
-    <item>
-      <title>Diario IA — 4 de diciembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-04.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-04.html</guid>
-      <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
-      <description>Alibaba lanza Qwen4-35B-A3B con foco en tareas largas y bajo costo de inferencia · Allen AI presenta Molmo 3 con comprensión geométrica y anclaje 3D nativo · Mistral traslada la arquitectura transformer a la simulación física de choques vehiculares</description>
     </item>
   </channel>
 </rss>
