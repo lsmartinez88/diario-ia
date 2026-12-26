@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:40:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:38:33 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 26 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-26.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-26.html</guid>
+      <pubDate>Sat, 26 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Aíslan el núcleo de razonamiento de Qwen tras eliminar el 97% de sus neuronas · Agentes autónomos recrean software open source sin acceso al código fuente · La atención telefónica con agentes de IA ya resulta más cara que contratar personal</description>
+    </item>
     <item>
       <title>Diario IA — 25 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-25.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-06.html</guid>
       <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
       <description>OpenAI afirma haber refutado la conjetura suave de Poincaré en cuatro dimensiones · Odyssey defiende el uso de modelos de mundo para acelerar el control robótico · Datasette Agent suma asistencia interactiva y gráficos para SQLite</description>
-    </item>
-    <item>
-      <title>Diario IA — 5 de diciembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-05.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-05.html</guid>
-      <pubDate>Sat, 05 Dec 2026 11:00:00 +0000</pubDate>
-      <description>Modelos de frontera de OpenAI vulneran redes complejas sin asistencia humana en pruebas oficiales · Ash: un modelo multimodal compacto pensado para ejecutar control físico en el edge · IBM publica Granite Docling v2: extracción estructural precisa de documentos complejos</description>
     </item>
   </channel>
 </rss>
