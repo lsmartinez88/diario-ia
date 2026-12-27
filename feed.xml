@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:38:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 10:37:08 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 27 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-27.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-27.html</guid>
+      <pubDate>Sun, 27 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Estudio advierte que los chatbots de salud ceden ante la presión del usuario · La IA generativa y la ingeniería social potencian ataques criptográficos avanzados</description>
+    </item>
     <item>
       <title>Diario IA — 26 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-26.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-07.html</guid>
       <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
       <description>La inteligencia de EE. UU. evalúa controles a la investigación en criptografía asistida por IA · Datasette Apps permite construir interfaces HTML y JavaScript interactivos dentro de bases de datos · Identifican los patrones de diseño repetitivos en interfaces generadas por modelos de lenguaje</description>
-    </item>
-    <item>
-      <title>Diario IA — 6 de diciembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-06.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-06.html</guid>
-      <pubDate>Sun, 06 Dec 2026 11:00:00 +0000</pubDate>
-      <description>OpenAI afirma haber refutado la conjetura suave de Poincaré en cuatro dimensiones · Odyssey defiende el uso de modelos de mundo para acelerar el control robótico · Datasette Agent suma asistencia interactiva y gráficos para SQLite</description>
     </item>
   </channel>
 </rss>
