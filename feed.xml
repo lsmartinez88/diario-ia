@@ -5,8 +5,15 @@
     <link>https://lsmartinez88.github.io/diario-ia/</link>
     <description>Diario personal de noticias de IA, generado a diario.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 27 Dec 2026 10:37:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:41:53 +0000</lastBuildDate>
     <atom:link href="https://lsmartinez88.github.io/diario-ia/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Diario IA — 28 de diciembre de 2026</title>
+      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-28.html</link>
+      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-28.html</guid>
+      <pubDate>Mon, 28 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Estudio independiente revela divergencias entre humanos y modelos sobre el humor computacional · Mistral AI reporta incidente de seguridad tras acceso no autorizado detectado en noviembre · El desafío del hardware físico en la era de los modelos de mundo</description>
+    </item>
     <item>
       <title>Diario IA — 27 de diciembre de 2026</title>
       <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-27.html</link>
@@ -139,13 +146,6 @@
       <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-08.html</guid>
       <pubDate>Tue, 08 Dec 2026 11:00:00 +0000</pubDate>
       <description>Cohere publica Transcribe 2 bajo licencia abierta e incluye una versión compacta para dictado · Un metaanálisis británico muestra que los modelos de lenguaje superan a humanos en persuasión y recaudación · GitHub presenta Copilot Fusion para orquestar modelos y abaratar tareas de desarrollo asistido</description>
-    </item>
-    <item>
-      <title>Diario IA — 7 de diciembre de 2026</title>
-      <link>https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-07.html</link>
-      <guid isPermaLink="true">https://lsmartinez88.github.io/diario-ia/ediciones/2026-12-07.html</guid>
-      <pubDate>Mon, 07 Dec 2026 11:00:00 +0000</pubDate>
-      <description>La inteligencia de EE. UU. evalúa controles a la investigación en criptografía asistida por IA · Datasette Apps permite construir interfaces HTML y JavaScript interactivos dentro de bases de datos · Identifican los patrones de diseño repetitivos en interfaces generadas por modelos de lenguaje</description>
     </item>
   </channel>
 </rss>

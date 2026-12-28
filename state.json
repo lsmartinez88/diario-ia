@@ -236,6 +236,7 @@
     "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
     "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
     "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
     "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model",
@@ -300,6 +301,7 @@
     "https://huggingface.co/Qwen/Qwen-Image-2.1-Turbo",
     "https://huggingface.co/Qwen/Qwen4-35B-A3B",
     "https://huggingface.co/RecursiveSI/flint",
+    "https://huggingface.co/TelegramMessenger/TinyASR",
     "https://huggingface.co/XHToken/Spark-X2.6-4B",
     "https://huggingface.co/XingChen-AGI/Xing4.0-29B-A4B",
     "https://huggingface.co/Zyphra/ZONOS3-Mini",
@@ -484,6 +486,7 @@
     "https://simonwillison.net/2026/Dec/24/dbshare-town",
     "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band",
+    "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry",
     "https://simonwillison.net/2026/Dec/3/datasette-graphql",
     "https://simonwillison.net/2026/Dec/4/datasette-lite",
@@ -770,6 +773,7 @@
     "https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns",
     "https://the-decoder.com/ai-models-hide-mistakes-in-their-own-work-reports-but-one-sentence-in-your-prompt-can-help",
     "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world",
+    "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont",
     "https://the-decoder.com/ai-models-written-reasoning-steps-correspond-to-distinct-internal-patterns-a-new-study-finds",
     "https://the-decoder.com/ai-performance-costs-are-falling-faster-than-those-of-any-previous-technology",
     "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros",
@@ -1013,6 +1017,7 @@
     "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows",
     "https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog",
     "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous",
+    "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts",
     "https://the-decoder.com/prismml-squeezes-an-agent-based-coding-model-with-27-billion-parameters-into-5-9-gb",
     "https://the-decoder.com/qwen3-8-omni-flash-undercuts-gemini-flash-pricing-while-matching-its-multimodal-benchmarks",
     "https://the-decoder.com/rapid-llm-development-is-outrunning-the-research-meant-to-explain-it-study-finds",
@@ -1054,6 +1059,7 @@
     "https://the-decoder.com/toyota-is-betting-6-4-billion-a-year-on-humanoid-robots-and-factory-automation",
     "https://the-decoder.com/trump-announces-ai-force-and-plans-for-an-ai-czar-as-he-pushes-unchecked-ai-growth",
     "https://the-decoder.com/trump-launches-super-intelligence-force-that-has-nothing-to-do-with-actual-superintelligence",
+    "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack",
     "https://the-decoder.com/two-german-courts-now-hold-google-liable-for-what-its-ai-overviews-say",
     "https://the-decoder.com/two-year-university-study-finds-banning-ai-from-classrooms-leaves-students-worse-off",
     "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy",
@@ -1658,6 +1664,7 @@
     "https://www.xataka.com/privacidad/esta-resuelto-meta-admite-error-sus-gafas-inteligentes-que-grababa-conversaciones-permiso",
     "https://www.xataka.com/robotica-e-ia/aragon-montara-gimnasio-para-robots-2027-donde-aprenderan-oficio-operarios-fabricas",
     "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+    "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
     "https://www.xataka.com/robotica-e-ia/entrenar-grandes-modelos-exige-cada-vez-hardware-china-responde-supercluster-100-000-tarjetas-nacionales",
     "https://www.xataka.com/robotica-e-ia/espanola-multiverse-ha-lanzado-modelo-ia-avanzado-europa-todo-apunta-a-que-casi-clon-modelo-chino-glm-5-2",
     "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
@@ -1673,6 +1680,7 @@
     "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
     "https://www.xataka.com/robotica-e-ia/zaragoza-sale-a-calle-centros-datos-no-generan-empleo-no-pagan-impuestos-se-quedan-todos-recursos",
     "https://www.xataka.com/seguridad/ciberataque-a-renfe-adif-confirma-que-ia-llevaba-meses-avisando-500gb-datos-clientes-quedan-al-descubierto",
+    "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
     "https://www.xataka.com/seguridad/riesgos-ciberseguridad-era-ia-se-han-multiplicado-10-jpmorgan",
     "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
     "https://www.xataka.com/servicios/microsoft-sufre-otra-gran-caida-sus-servicios-nube-apenas-mes-despues-problemas-outlook",
@@ -1680,6 +1688,16 @@
     "https://www.xataka.com/wearables/apple-watch-iba-a-ser-reloj-siri-ahora-campo-batalla-donde-chatgpt-claude-grok-se-disputan-tu-muneca"
   ],
   "ediciones": [
+    {
+      "fecha": "2026-12-28",
+      "titulares": [
+        "Estudio independiente revela divergencias entre humanos y modelos sobre el humor computacional",
+        "Mistral AI reporta incidente de seguridad tras acceso no autorizado detectado en noviembre",
+        "El desafío del hardware físico en la era de los modelos de mundo",
+        "Balance anual sobre ingeniería agéntica y la necesidad de incorporar voces críticas"
+      ],
+      "total": 8
+    },
     {
       "fecha": "2026-12-27",
       "titulares": [
